@@ -45,10 +45,10 @@ CONNECT = ("Connect", [
 THEMES = {
     "dark": dict(bg="#0d1117", border="#30363d", text="#c9d1d9", key="#ffa657", head="#58a6ff",
                  num="#79c0ff", dots="#484f58", accent="#7ee787", bar="#39d353", empty="#21262d",
-                 grad=("#58a6ff", "#bc8cff", "#ffa657")),
+                 portrait="#c9d1d9"),
     "light": dict(bg="#ffffff", border="#d0d7de", text="#24292f", key="#953800", head="#0969da",
                   num="#0550ae", dots="#afb8c1", accent="#1a7f37", bar="#2da44e", empty="#eaeef2",
-                  grad=("#0969da", "#8250df", "#bc4c00")),
+                  portrait="#000000"),
 }
 
 W, H = 1115, 690
@@ -178,7 +178,7 @@ def build(theme, s, weeks):
 
     # portrait: textLength pins each row's width whatever font is used
     cw = 4.5
-    out.append('<g font-size="8" fill="url(#g)">')
+    out.append(f'<g font-size="8" fill="{t["portrait"]}">')
     for i, row in enumerate(portrait):
         body = row.strip()
         if body:
@@ -226,9 +226,7 @@ def build(theme, s, weeks):
     y += ROW * 1.55
     section(*CONNECT)
 
-    a, b, c = t["grad"]
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Sibgatul Hassen's GitHub profile card" font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="{FS}" xml:space="preserve">
-<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="{LEFT}" y1="480" x2="{COL - 34}" y2="120"><stop offset="0" stop-color="{a}"/><stop offset=".5" stop-color="{b}"/><stop offset="1" stop-color="{c}"/></linearGradient></defs>
 <rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="10" fill="{t["bg"]}" stroke="{t["border"]}"/>
 ''' + "\n".join(out) + "\n</svg>\n"
     return svg

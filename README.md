@@ -1,7 +1,7 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
-  <img alt="Sibgatul-Hassen's GitHub profile" src="dark_mode.svg" />
-</picture>
+# Profile
 
-# Profile-ASCII
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="card_dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="card_light.svg" />
+  <img alt="Sibgatul-Hassen's GitHub profile" src="card_dark.svg" />
+</picture>
