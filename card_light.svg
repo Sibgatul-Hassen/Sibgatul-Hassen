@@ -180,7 +180,7 @@
 <text x="1087.0" y="507.5" fill="#0550ae" text-anchor="end">0</text>
 <text x="496.0" y="529.0" fill="#953800">Uptime</text>
 <line x1="558.2" x2="846.2" y1="528.0" y2="528.0" stroke="#afb8c1" stroke-width="1.5" stroke-dasharray="1.5 6"/>
-<text x="1087.0" y="529.0" fill="#24292f" text-anchor="end">3 years, 3 months, 10 days</text>
+<text x="1087.0" y="529.0" fill="#24292f" text-anchor="end">3 years, 3 months, 11 days</text>
 <text x="496.0" y="550.5" fill="#953800">Most used</text>
 <line x1="585.3" x2="783.0" y1="549.5" y2="549.5" stroke="#afb8c1" stroke-width="1.5" stroke-dasharray="1.5 6"/>
 <text x="1087.0" y="550.5" fill="#24292f" text-anchor="end">TypeScript 32%, PHP 27%, HTML 19%</text>
